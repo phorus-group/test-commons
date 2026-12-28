@@ -65,6 +65,9 @@ configurations.configureEach {
         if (requested.group == "org.freemarker" && requested.name == "freemarker") {
             useVersion("2.3.35")
         }
+        if (requested.group == "io.projectreactor" && requested.name == "reactor-core") {
+            useVersion("3.8.7")
+        }
     }
 }
 
